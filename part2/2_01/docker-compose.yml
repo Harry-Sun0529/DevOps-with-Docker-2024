@@ -1,0 +1,7 @@
+version: '3.8'
+services:
+  simple-VOLUMES-service:
+    image: devopsdockeruh/simple-web-service:ubuntu
+    volumes:
+      - ./text.log:/usr/src/app/text.log
+    container_name: simple-VOLUMES-service

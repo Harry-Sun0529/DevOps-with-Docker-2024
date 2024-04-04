@@ -1,0 +1,5 @@
+
+```console
+$ sudo docker build -t example-backend .
+$ sudo docker run -p 8080:8080 example-backend
+```
