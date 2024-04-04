@@ -1,4 +1,5 @@
 material-applications/
 
-part1/1_11/spring-example-project/
-part1/1_12/example-frontend/
+**/spring-example-project/
+**/example-frontend/
+**/example-backend/
